@@ -1,0 +1,2 @@
+My main goal is to become an AI engineer by building real projects every week.
+RAG stands for Retrieval-Augmented Generation, which connects LLMs to private local data.

@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Notes AI
+.DS_Store
+index.json
+
+# Ignore all notes except the samples
+notes/*
+!notes/python_basics.txt
+!notes/ai_goals.txt
+!notes/rag_notes.md
