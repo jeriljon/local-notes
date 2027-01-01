@@ -2,9 +2,11 @@
 
 Ask questions about your own notes and get answers with sources, using AI models that run entirely on your own computer.
 
-This is a hands-on learning project for Python and AI engineering. It builds a small **Retrieval-Augmented Generation (RAG)** app from scratch, with no framework, so every step is visible. It runs on macOS and Windows 11. After the one-time model download, it needs no internet connection.
+This is a hands-on learning project for Python and AI engineering. 
+It builds a small **Retrieval-Augmented Generation (RAG)** app from scratch, with no framework, so every step is visible. 
+It runs on macOS and Windows 11. After the one-time model download, it needs no internet connection.
 
-## How it works
+## How it works     
 
 ```mermaid
 flowchart LR
