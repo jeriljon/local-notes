@@ -1,6 +1,6 @@
 # AI/ML Foundations: The Daily Reference Guide
 
-Everything you need to explain how AI works, from "what is a model?" to "what happens inside ChatGPT?". It is written so a 15-year-old can follow it, and it is precise enough for an interview.
+Everything you need to explain how AI works, from "what is a model?" to "what happens inside ChatGPT?". 
 
 **Three ways to use it**
 
@@ -9,20 +9,6 @@ Everything you need to explain how AI works, from "what is a model?" to "what ha
 | **Every day** | Read Section 1. Then do one day of the weekly plan below. | 15 min |
 | **Quick lookup** | Go to the [A to Z index](#17-a-to-z-index). | 1 min |
 | **Before an interview** | Read Sections 1, 12 and 13. Then say the answers in Section 15 out loud. | 45 min |
-
-**Weekly plan**
-
-| Day | Read | Then test yourself |
-| :--- | :--- | :--- |
-| Mon | Sections 2 and 3 (big picture, maths) | Questions 11, 12 |
-| Tue | Section 4 (classic machine learning) | Questions 13, 14 |
-| Wed | Sections 5 and 6 (learning, neural networks) | Questions 3, 9, 15, 16 |
-| Thu | Sections 7 and 8 (inside the Transformer) | Questions 1, 2, 7, 10 |
-| Fri | Sections 9 and 10 (training and running LLMs) | Questions 4, 5, 6, 8, 17 |
-| Sat | Section 11 (building with LLMs) | Questions 18, 19, 20 |
-| Sun | No reading. Explain three topics out loud from Section 15. | Redo what you got wrong |
-
-> **The one rule:** cover the answer and try to recall it before you look. Rereading feels like learning. Recalling *is* learning.
 
 ## Contents
 
